@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vishal V | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif;}
+html {scroll-behavior: smooth;}
+body {background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color:#fff; line-height:1.6;}
+
+/* Navbar */
+nav {display:flex; justify-content:space-between; align-items:center; padding:20px 50px; background: rgba(0,0,0,0.4); position:sticky; top:0; z-index:1000; border-bottom:1px solid #00d4ff;}
+.logo {font-size:32px; font-weight:700;} .logo span {color:#00d4ff;}
+.nav-links {list-style:none; display:flex;} .nav-links li {margin-left:25px;}
+.nav-links a {color:white; text-decoration:none; font-weight:500; transition:0.3s;}
+.nav-links a:hover {color:#00d4ff; transform: scale(1.1);}
+
+/* Hero */
+.hero {display:flex; flex-direction:column; align-items:center; justify-content:center; padding:150px 20px; position:relative; overflow:hidden; text-align:center;}
+.profile-pic {width:250px; height:250px; border-radius:50%; overflow:hidden; border:6px solid #00d4ff; margin-bottom:30px; box-shadow:0 0 40px rgba(0,212,255,0.8); transition: transform 0.5s;}
+.profile-pic img {width:100%; height:100%; object-fit:cover;}
+.profile-pic:hover {transform: scale(1.1);}
+.hero h2 {font-size:2.8rem; margin-bottom:15px;} .hero h2 span {color:#00d4ff;}
+.hero p {margin:10px 0 25px; font-size:1.2rem;}
+.btn {background:#00d4ff; color:#000; padding:15px 35px; border-radius:50px; text-decoration:none; font-weight:700; transition:0.3s;}
+.btn:hover {background:#fff; color:#00d4ff; transform:scale(1.05);}
+
+/* Section Boxes */
+section {padding:80px 20px; display:flex; justify-content:center;}
+.section-box {background: rgba(0,0,0,0.5); border-radius:25px; padding:50px; max-width:1000px; width:100%; box-shadow:0 0 30px rgba(0,212,255,0.4);}
+section h2 {font-size:2.5rem; margin-bottom:30px; color:#00d4ff; text-align:center;}
+
+/* About */
+.about p, .info p {margin:12px 0; font-size:1.1rem; max-width:800px; margin-left:auto; margin-right:auto;}
+
+/* Skills & Certifications */
+.skills ul, .certifications ul {list-style:none; padding:0;}
+.skills li, .certifications li {margin:12px 0; font-size:1.1rem;}
+
+/* Projects */
+.projects .project-container {display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px;}
+.project-card {background: rgba(255,255,255,0.1); padding:25px; border-radius:20px; transition:transform 0.5s, box-shadow 0.5s; box-shadow:0 0 15px rgba(0,0,0,0.2);}
+.project-card:hover {transform:translateY(-15px); box-shadow:0 0 25px rgba(0,212,255,0.8);}
+.project-card h3 {color:#00d4ff; margin-bottom:15px; font-size:1.4rem;}
+
+/* Contact */
+.contact form {display:flex; flex-direction:column; align-items:center; gap:20px; max-width:500px; margin:0 auto;}
+.contact input, .contact textarea {width:100%; padding:15px; border:none; border-radius:10px; outline:none; font-size:1rem;}
+.contact button {background:#00d4ff; color:#000; padding:12px 30px; border-radius:25px; cursor:pointer; font-weight:600; transition:0.3s;}
+.contact button:hover {background:#fff; color:#00d4ff; transform:scale(1.05);}
+
+/* Thank You Box */
+.thank-you {background: rgba(0,212,255,0.2); border-radius:25px; padding:50px; text-align:center; color:#000; font-weight:700; font-size:2rem; margin-bottom:50px;}
+
+/* Footer */
+footer {text-align:center; padding:25px; background:rgba(0,0,0,0.4); font-size:1rem; border-top:1px solid #00d4ff;}
+
+/* Background animation */
+@keyframes gradient {0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+body {background-size: 200% 200%; animation: gradient 15s ease infinite;}
+
+/* Responsive */
+@media(max-width:900px){.nav-links li{margin-left:15px;}.hero{padding:100px 20px;}.hero h2{font-size:2.2rem;}.btn{padding:12px 28px;}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Vishal<span>V</span></div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="home" class="hero">
+  <div class="profile-pic" id="profile-placeholder">Profile Image Here</div>
+  <h2>Hello, I'm <span>Vishal V</span></h2>
+  <p>Computer Science Student | CGPA: <strong>8.5</strong></p>
+  <a href="#contact" class="btn">Contact Me</a>
+</section>
+
+<section id="about" class="about">
+  <div class="section-box">
+    <h2>About Me</h2>
+    <p>I’m a passionate computer science student skilled in web development, AI-based projects, and creative designs. I focus on building efficient systems and innovative solutions.</p>
+    <div class="info">
+      <p><strong>Address:</strong> No S81, Egavalliamman Koil Street, Tiruvottiyur, Chennai - 19</p>
+      <p><strong>Email:</strong> vv4706srmist.edu.in</p>
+      <p><strong>Phone:</strong> 6382341368</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="skills">
+  <div class="section-box">
+    <h2>Skills</h2>
+    <ul>
+      <li><strong>Web Development:</strong> HTML5, CSS3, React.js</li>
+      <li><strong>Database & Tools:</strong> VS Code, GitHub</li>
+      <li><strong>Other Skills:</strong> Problem Solving, Team Collaboration, Project Management, OOP</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects" class="projects">
+  <div class="section-box">
+    <h2>Projects</h2>
+    <div class="project-container">
+      <div class="project-card"><h3>Portfolio Website</h3><p>A personal website showcasing my skills, education, and work.</p></div>
+      <div class="project-card"><h3>Navarathri Golu Project</h3><p>An interactive cultural web display built using HTML, CSS, and JS.</p></div>
+      <div class="project-card"><h3>SIH AI Fitness App</h3><p>AI-powered fitness platform for smart workout and diet tracking.</p></div>
+      <div class="project-card"><h3>Diwali Beauty Parlour Poster</h3><p>Festive poster with animation and interactive offers for clients.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="section-box">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <div style="margin-top:40px; text-align:center;">
+      <p><strong>Mobile:</strong> 6382341368</p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/vishalv" target="_blank" style="color:#00d4ff;">linkedin.com/in/vishalv</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/vishalv" target="_blank" style="color:#00d4ff;">github.com/vishalv</a></p>
+      <p><strong>Gmail:</strong> <a href="mailto:vv4706srmist.edu.in" style="color:#00d4ff;">vv4706srmist.edu.in</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="section-box">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<section class="thank-you">
+  Thank You!
+</section>
+
+<footer>© 2025 Vishal V | All Rights Reserved</footer>
+
+<script>
+const profileDiv = document.getElementById('profile-placeholder');
+const img = new Image();
+img.src = 'vishal pic.jpg.jpg'; // change path if needed
+img.onload = () => {profileDiv.textContent=''; profileDiv.appendChild(img);}
+img.onerror = () => {profileDiv.textContent='Profile Image Here';}
+</script>
+
+</body>
+</html>
+
+
+
